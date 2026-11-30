@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>静态网页</title>
+        <style>
+            h1
+            {
+                color:gold;
+                text-align:center;
+                font-size:larger;
+            }
+            p
+            {
+                color:forestgreen;
+                text-align:center;
+                font-size:large;
+            }
+            button
+            {
+                font-size:x-large;
+                text-align:center;
+                display:block;
+                margin:0 auto;
+            }
+            </style>
+            </head>
+
+            <body>
+                <h1>欢迎来到我的静态网页</h1>
+                <p>这是一个简单的HTML相关网页</p>
+                <p id="demo">这行字其实不会显示出来</p>
+                <script>
+                    document.getElementById("demo").innerHTML='My name is Andrew';
+                    </script>
+                    <button type="button" onclick="alert('welcome to my static webpage')">点击我！</button>
+                    </body>
+                    </html>
